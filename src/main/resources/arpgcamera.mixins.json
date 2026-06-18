@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.arpgcamera.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraAccess",
+    "CameraMixin",
+    "GameRendererMixin",
+    "MouseHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

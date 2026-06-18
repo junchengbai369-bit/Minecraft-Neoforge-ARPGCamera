@@ -1,0 +1,15 @@
+.gradle/
+build/
+out/
+
+*.class
+*.log
+*.tmp
+
+.idea/
+*.iml
+
+run/
+runs/
+
+src/generated/
