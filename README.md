@@ -31,4 +31,4 @@ player, active ARPG camera snapshot, or valid hit.
 - Minecraft: 1.21.1
 - Loader: NeoForge 21.1.x
 - Java: 21
-- The project expects Gradle or a Gradle wrapper. This checkout currently does not include `gradlew.bat`.
+- The project includes the Gradle wrapper for Windows and POSIX shells.
